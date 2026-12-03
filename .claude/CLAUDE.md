@@ -43,4 +43,4 @@ SDK (README "Why no MCP SDK").
   provision|deploy`). State is `mcp.db` plus `secrets.key`. With no local
   login, the first deploy sets SSO from the Keychain `um-mcp`
   (`make deploy SET_SSO=true` to set it again).
-- The user runs all `git commit`s themselves (YubiKey signing). Don't commit.
+- Claude may run `git commit` after showing Tyler the changed files and the message; the YubiKey signature pops a PIN dialog he approves. If no dialog appears, stop and let him commit.
